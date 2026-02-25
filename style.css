@@ -1,0 +1,80 @@
+body {
+    background-color: #e6ccff; /* soft lavender */
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #9933cc;
+    font-size: 42px;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #7a29a3;
+}
+
+p {
+    color: #4d2c5e;
+    font-size: 18px;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+    display: inline-block;
+    text-align: left;
+}
+
+li {
+    margin: 6px 0;
+}
+
+hr {
+    width: 60%;
+    border: 1px solid #b366ff;
+}
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* makes it circle */
+    margin-top: 10px;
+    border: 4px solid #b366ff;
+}
+.card {
+    background-color: #f3e6ff;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.cute-btn {
+    background-color: #b366ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.cute-btn:hover {
+    background-color: #9933cc;
+    transform: scale(1.05);
+}
+.dark-mode {
+    background-color: #1a001a;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #330033;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode p,
+.dark-mode li {
+    color: #ffccff;
+}
